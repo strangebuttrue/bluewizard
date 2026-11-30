@@ -1,0 +1,14 @@
+THE SCRAMBLER
+=============
+
+This device makes complex-but-repeating(?) sequences from one oscillator using phase multiplication.
+
+The LLFO at left puts out a slow ramp. One DIV divides this into triggers and another into ramps. The first S&H turns this into a MODULO sequence that's the same with every period of the oscillator and then fun begins: 
+
+The sequence reaches a SHIFT REGISTER triggered by the first DIV. Eight channels are then scrambled by a SEQUENTIAL SWITCH triggered by a third DIV.
+
+Prime ratios of the DIV settings are your friend, generally, and this tool produces its most legible results when the third DIV is set to a higher ratio than the first. 
+
+Also note the relationship between the number of SEQUENTIAL SWITCH steps and the third DIV setting - if these divide evenly, each period of the LLFO will produce the same sequence; if not, it will cycle through a set of variations. 
+
+fun moves: Modulating the master oscillator will not change the sequence, but WILL alter the trigger rhythm overall. Connecting CLK outputs of either of the first two DIVs to the switch's DOWN or RESET inputs can produce interesting results, too.

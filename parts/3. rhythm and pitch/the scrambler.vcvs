@@ -1,0 +1,851 @@
+{
+  "modules": [
+    {
+      "id": 7407718488730053,
+      "plugin": "StochasticTelegraph",
+      "model": "Fermata",
+      "version": "2.0.30",
+      "params": [],
+      "rightModuleId": 2708907436624953,
+      "data": {
+        "text": "THE SCRAMBLER\n=============\n\nThis device makes complex-but-repeating(?) sequences from one oscillator using phase multiplication.\n\nThe LLFO at left puts out a slow ramp. One DIV divides this into triggers and another into ramps. The first S&H turns this into a MODULO sequence that's the same with every period of the oscillator and then fun begins: \n\nThe sequence reaches a SHIFT REGISTER triggered by the first DIV. Eight channels are then scrambled by a SEQUENTIAL SWITCH triggered by a third DIV.\n\nPrime ratios of the DIV settings are your friend, generally, and this tool produces its most legible results when the third DIV is set to a higher ratio than the first. \n\nAlso note the relationship between the number of SEQUENTIAL SWITCH steps and the third DIV setting - if these divide evenly, each period of the LLFO will produce the same sequence; if not, it will cycle through a set of variations. \n\nfun moves: Modulating the master oscillator will not change the sequence, but WILL alter the trigger rhythm overall. Connecting CLK outputs of either of the first two DIVs to the switch's DOWN or RESET inputs can produce interesting results. Using a comparator to limit the final S&H gate to pass through only at a certain CV range works great too. wow\n",
+        "width": 3,
+        "screen_colors": 281200098803712,
+        "font_choice": "fonts/RobotoMono-Medium.ttf",
+        "visible_lines": 28,
+        "title_text": "THE SCRAMBLER"
+      },
+      "pos": [
+        62,
+        -1
+      ]
+    },
+    {
+      "id": 3381338847037236,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 2708907436624953,
+      "rightModuleId": 5326769188695959,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.78099977970123291,
+          0.34800028800964355,
+          0.0130000039935112
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        66,
+        -1
+      ]
+    },
+    {
+      "id": 2708907436624953,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7407718488730053,
+      "rightModuleId": 3381338847037236,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.67699998617172241,
+          0.29700088500976563,
+          0.29600065946578979
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        65,
+        -1
+      ]
+    },
+    {
+      "id": 2069120211583784,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 2832784339313824,
+      "rightModuleId": 3773873403461232,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          1.0,
+          0.012000000104308128,
+          0.058999974280595779
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        101,
+        -1
+      ]
+    },
+    {
+      "id": 4718281988989949,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 2488600749469951,
+      "rightModuleId": 654842017425717,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.78099977970123291,
+          0.34800028800964355,
+          0.0130000039935112
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        73,
+        -1
+      ]
+    },
+    {
+      "id": 512061018480613,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 1632228523617820,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          1.0,
+          0.26700004935264587,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        113,
+        -1
+      ]
+    },
+    {
+      "id": 654842017425717,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 4718281988989949,
+      "rightModuleId": 8235492467792120,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.67699998617172241,
+          0.29700088500976563,
+          0.29600065946578979
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        74,
+        -1
+      ]
+    },
+    {
+      "id": 8235492467792120,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 654842017425717,
+      "rightModuleId": 3231303139634686,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.60800027847290039,
+          0.0,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        75,
+        -1
+      ]
+    },
+    {
+      "id": 7340821347575209,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 617466108507048,
+      "rightModuleId": 2618612821317220,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.56100034713745117,
+          0.09400031715631485,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        81,
+        -1
+      ]
+    },
+    {
+      "id": 5326769188695959,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-LLFO",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": -0.35329055786132813,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        },
+        {
+          "value": 2.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 3381338847037236,
+      "rightModuleId": 2488600749469951,
+      "data": {
+        "offset_scale": 1.0,
+        "output_sampling": 0.0,
+        "pulse_width": -0.85106378793716431,
+        "smoothing": 0.0,
+        "reset_on_wave_change": false
+      },
+      "pos": [
+        67,
+        -1
+      ]
+    },
+    {
+      "id": 1208248745302931,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-SampleHold",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 1097031956329605,
+      "rightModuleId": 3014164077770045,
+      "data": {
+        "poly_input": 0,
+        "noise_type": 0,
+        "range_offset": 1.0,
+        "range_scale": 5.0,
+        "smoothing_ms": 0.0
+      },
+      "pos": [
+        87,
+        -1
+      ]
+    },
+    {
+      "id": 1632228523617820,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-SampleHold",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 3773873403461232,
+      "rightModuleId": 512061018480613,
+      "data": {
+        "poly_input": 0,
+        "noise_type": 0,
+        "range_offset": 1.0,
+        "range_scale": 5.0,
+        "smoothing_ms": 0.0
+      },
+      "pos": [
+        110,
+        -1
+      ]
+    },
+    {
+      "id": 617466108507048,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 3231303139634686,
+      "rightModuleId": 7340821347575209,
+      "data": {
+        "text": "trig S&H to SR",
+        "fg": "#ff1313",
+        "bg": "#000000"
+      },
+      "pos": [
+        79,
+        -1
+      ]
+    },
+    {
+      "id": 1097031956329605,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 2618612821317220,
+      "rightModuleId": 1208248745302931,
+      "data": {
+        "text": "pitches",
+        "fg": "#ff1313",
+        "bg": "#000000"
+      },
+      "pos": [
+        85,
+        -1
+      ]
+    },
+    {
+      "id": 2832784339313824,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 8257930148220562,
+      "rightModuleId": 2069120211583784,
+      "data": {
+        "text": "switch trigger",
+        "fg": "#ff1313",
+        "bg": "#000000"
+      },
+      "pos": [
+        99,
+        -1
+      ]
+    },
+    {
+      "id": 3014164077770045,
+      "plugin": "GrandeModular",
+      "model": "SampleDelays",
+      "version": "2.8.0",
+      "params": [],
+      "leftModuleId": 1208248745302931,
+      "rightModuleId": 7954739949264187,
+      "pos": [
+        90,
+        -1
+      ]
+    },
+    {
+      "id": 3231303139634686,
+      "plugin": "ZZC",
+      "model": "Div",
+      "version": "2.1.2",
+      "params": [
+        {
+          "value": 14.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 8235492467792120,
+      "rightModuleId": 617466108507048,
+      "data": {
+        "gateMode": true
+      },
+      "pos": [
+        76,
+        -1
+      ]
+    },
+    {
+      "id": 2488600749469951,
+      "plugin": "Fundamental",
+      "model": "VCA-1",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 5326769188695959,
+      "rightModuleId": 4718281988989949,
+      "pos": [
+        70,
+        -1
+      ]
+    },
+    {
+      "id": 2618612821317220,
+      "plugin": "ZZC",
+      "model": "Div",
+      "version": "2.1.2",
+      "params": [
+        {
+          "value": 10.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 7340821347575209,
+      "rightModuleId": 1097031956329605,
+      "data": {
+        "gateMode": true
+      },
+      "pos": [
+        82,
+        -1
+      ]
+    },
+    {
+      "id": 7954739949264187,
+      "plugin": "ML_modules",
+      "model": "ShiftRegister",
+      "version": "2.0.3",
+      "params": [],
+      "leftModuleId": 3014164077770045,
+      "rightModuleId": 8257930148220562,
+      "data": {
+        "resetOnStart": 1,
+        "values": [
+          0.00013828277587890625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.8571653366088867,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          5.714418888092041,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.5714483261108398,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.4287066459655762,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.285736083984375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.1429920196533203,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.9073486328125e-5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pos": [
+        92,
+        -1
+      ]
+    },
+    {
+      "id": 3773873403461232,
+      "plugin": "ML_modules",
+      "model": "SeqSwitch",
+      "version": "2.0.3",
+      "params": [
+        {
+          "value": 5.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        }
+      ],
+      "leftModuleId": 2069120211583784,
+      "rightModuleId": 1632228523617820,
+      "data": {
+        "inputRange": 0
+      },
+      "pos": [
+        102,
+        -1
+      ]
+    },
+    {
+      "id": 8257930148220562,
+      "plugin": "ZZC",
+      "model": "Div",
+      "version": "2.1.2",
+      "params": [
+        {
+          "value": 70.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 7954739949264187,
+      "rightModuleId": 2832784339313824,
+      "data": {
+        "gateMode": true
+      },
+      "pos": [
+        96,
+        -1
+      ]
+    }
+  ],
+  "cables": [
+    {
+      "id": 4803041723555560,
+      "outputModuleId": 2618612821317220,
+      "outputId": 1,
+      "inputModuleId": 1208248745302931,
+      "inputId": 3,
+      "color": "#dd6600"
+    },
+    {
+      "id": 8181320475504074,
+      "outputModuleId": 7954739949264187,
+      "outputId": 0,
+      "inputModuleId": 3773873403461232,
+      "inputId": 0,
+      "color": "#dd6600"
+    },
+    {
+      "id": 6236063075850703,
+      "outputModuleId": 7954739949264187,
+      "outputId": 1,
+      "inputModuleId": 3773873403461232,
+      "inputId": 1,
+      "color": "#dd6600"
+    },
+    {
+      "id": 8650714746839374,
+      "outputModuleId": 7954739949264187,
+      "outputId": 2,
+      "inputModuleId": 3773873403461232,
+      "inputId": 2,
+      "color": "#dd6600"
+    },
+    {
+      "id": 790002897684532,
+      "outputModuleId": 7954739949264187,
+      "outputId": 3,
+      "inputModuleId": 3773873403461232,
+      "inputId": 3,
+      "color": "#dd6600"
+    },
+    {
+      "id": 985268091664037,
+      "outputModuleId": 7954739949264187,
+      "outputId": 4,
+      "inputModuleId": 3773873403461232,
+      "inputId": 4,
+      "color": "#ff8b37"
+    },
+    {
+      "id": 6777716974422715,
+      "outputModuleId": 7954739949264187,
+      "outputId": 5,
+      "inputModuleId": 3773873403461232,
+      "inputId": 5,
+      "color": "#dd6600"
+    },
+    {
+      "id": 6562440120959480,
+      "outputModuleId": 7954739949264187,
+      "outputId": 6,
+      "inputModuleId": 3773873403461232,
+      "inputId": 6,
+      "color": "#dd6600"
+    },
+    {
+      "id": 2246405065807473,
+      "outputModuleId": 7954739949264187,
+      "outputId": 7,
+      "inputModuleId": 3773873403461232,
+      "inputId": 7,
+      "color": "#dd6600"
+    },
+    {
+      "id": 8087782776051298,
+      "outputModuleId": 8257930148220562,
+      "outputId": 0,
+      "inputModuleId": 3773873403461232,
+      "inputId": 9,
+      "color": "#f3374b"
+    },
+    {
+      "id": 2782056582475491,
+      "outputModuleId": 5326769188695959,
+      "outputId": 0,
+      "inputModuleId": 2488600749469951,
+      "inputId": 0,
+      "color": "#ff7777"
+    },
+    {
+      "id": 4939138432007296,
+      "outputModuleId": 3773873403461232,
+      "outputId": 0,
+      "inputModuleId": 1632228523617820,
+      "inputId": 3,
+      "color": "#ff8b37"
+    },
+    {
+      "id": 3591347440546477,
+      "outputModuleId": 5326769188695959,
+      "outputId": 0,
+      "inputModuleId": 3231303139634686,
+      "inputId": 1,
+      "color": "#ff7777"
+    },
+    {
+      "id": 7073881703402091,
+      "outputModuleId": 5326769188695959,
+      "outputId": 0,
+      "inputModuleId": 2618612821317220,
+      "inputId": 1,
+      "color": "#ffbb22"
+    },
+    {
+      "id": 1068117931616675,
+      "outputModuleId": 5326769188695959,
+      "outputId": 0,
+      "inputModuleId": 8257930148220562,
+      "inputId": 1,
+      "color": "#ff7777"
+    },
+    {
+      "id": 505939226548399,
+      "outputModuleId": 3231303139634686,
+      "outputId": 0,
+      "inputModuleId": 3014164077770045,
+      "inputId": 0,
+      "color": "#ff0000"
+    },
+    {
+      "id": 6768207837579148,
+      "outputModuleId": 3014164077770045,
+      "outputId": 0,
+      "inputModuleId": 7954739949264187,
+      "inputId": 1,
+      "color": "#ff0000"
+    },
+    {
+      "id": 7891818162209665,
+      "outputModuleId": 8257930148220562,
+      "outputId": 0,
+      "inputModuleId": 1632228523617820,
+      "inputId": 2,
+      "color": "#ff0000"
+    },
+    {
+      "id": 2128953154461787,
+      "outputModuleId": 1208248745302931,
+      "outputId": 1,
+      "inputModuleId": 7954739949264187,
+      "inputId": 0,
+      "color": "#dd6600"
+    },
+    {
+      "id": 1259179562137725,
+      "outputModuleId": 3231303139634686,
+      "outputId": 0,
+      "inputModuleId": 1208248745302931,
+      "inputId": 2,
+      "color": "#ff0000"
+    }
+  ]
+}
