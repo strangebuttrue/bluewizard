@@ -1,10 +1,129 @@
 {
   "modules": [
     {
-      "id": 5386950514690086,
+      "id": 4714588747586211,
+      "plugin": "StochasticTelegraph",
+      "model": "Fermata",
+      "version": "2.0.32",
+      "params": [],
+      "rightModuleId": 6820202276422574,
+      "data": {
+        "text": "The 12 Just Tones\n=================\n\nThis device outputs 12 voltages of stacked Pythagorean fifths, from Db around to F#. Be aware of where this puts your comma, and use CV (the module) to transpose around by fifths, if you want it someplace else. Run it into a COERCE for nice quantization.",
+        "width": 3,
+        "screen_colors": 1095216660480,
+        "font_choice": "fonts/RobotoMono-Bold.ttf",
+        "visible_lines": 28,
+        "title_text": "The 12 Just Tones"
+      },
+      "pos": [
+        65,
+        -1
+      ]
+    },
+    {
+      "id": 8807778771806782,
+      "plugin": "computerscare",
+      "model": "computerscare-debug",
+      "version": "2.4.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 2.0,
+          "id": 4
+        },
+        {
+          "value": 1.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        }
+      ],
+      "leftModuleId": 4433332457627259,
+      "rightModuleId": 8901890348922292,
+      "data": {
+        "outputRange": 0,
+        "triggerBlinkers": false,
+        "visualMode": 0,
+        "barMode": 0,
+        "theme": 0,
+        "textOpacity": 1.0,
+        "barsOpacity": 1.0,
+        "textMode": 0,
+        "bipolarColorMode": 0,
+        "lines": [
+          0.075000002980232239,
+          0.6600000262260437,
+          0.24500000476837158,
+          0.82999998331069946,
+          0.41499999165534973,
+          0.0,
+          0.58499997854232788,
+          0.17000000178813934,
+          0.75499999523162842,
+          0.34000000357627869,
+          0.92500001192092896,
+          0.50999999046325684,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pos": [
+        76,
+        -1
+      ]
+    },
+    {
+      "id": 8901890348922292,
       "plugin": "computerscare",
       "model": "computerscare-knolypobs",
-      "version": "2.3.11",
+      "version": "2.4.4",
       "params": [
         {
           "value": 0.075000002980232239,
@@ -147,38 +266,17 @@
           "id": 34
         }
       ],
-      "leftModuleId": 3399276465270131,
-      "rightModuleId": 5137660459732674,
+      "leftModuleId": 8807778771806782,
       "data": {
         "bipolarMainKnobs": false
       },
       "pos": [
-        108,
+        82,
         -1
       ]
     },
     {
-      "id": 3399276465270131,
-      "plugin": "StochasticTelegraph",
-      "model": "Fermata",
-      "version": "2.0.30",
-      "params": [],
-      "rightModuleId": 5386950514690086,
-      "data": {
-        "text": "The 12 Just Tones\n=================\n\nThis device outputs 12 voltages of stacked Pythagorean fifths, from Db around to F#. Be aware of where this puts your comma, and use CV (the module) to transpose around by fifths, if you want it someplace else. Run it into a COERCE for nice quantization.",
-        "width": 3,
-        "screen_colors": 1095216660480,
-        "font_choice": "fonts/RobotoMono-Bold.ttf",
-        "visible_lines": 28,
-        "title_text": "The 12 Just Tones"
-      },
-      "pos": [
-        105,
-        -1
-      ]
-    },
-    {
-      "id": 2651748581265129,
+      "id": 1752792538345290,
       "plugin": "Bogaudio",
       "model": "Bogaudio-PolyMult",
       "version": "2.6.47",
@@ -188,16 +286,16 @@
           "id": 0
         }
       ],
-      "leftModuleId": 5137660459732674,
-      "rightModuleId": 8092529727411730,
+      "leftModuleId": 6820202276422574,
+      "rightModuleId": 4433332457627259,
       "data": {},
       "pos": [
-        114,
+        70,
         -1
       ]
     },
     {
-      "id": 5137660459732674,
+      "id": 6820202276422574,
       "plugin": "dbRackSequencer",
       "model": "CV",
       "version": "2.6.3",
@@ -211,155 +309,57 @@
           "id": 1
         }
       ],
-      "leftModuleId": 5386950514690086,
-      "rightModuleId": 2651748581265129,
+      "leftModuleId": 4714588747586211,
+      "rightModuleId": 1752792538345290,
       "pos": [
-        112,
+        68,
         -1
       ]
     },
     {
-      "id": 8092529727411730,
+      "id": 4433332457627259,
       "plugin": "ML_modules",
       "model": "Sum8",
       "version": "2.0.3",
       "params": [],
-      "leftModuleId": 2651748581265129,
-      "rightModuleId": 4179751505682043,
+      "leftModuleId": 1752792538345290,
+      "rightModuleId": 8807778771806782,
       "pos": [
-        117,
-        -1
-      ]
-    },
-    {
-      "id": 4179751505682043,
-      "plugin": "computerscare",
-      "model": "computerscare-debug",
-      "version": "2.3.11",
-      "params": [
-        {
-          "value": 0.0,
-          "id": 0
-        },
-        {
-          "value": 0.0,
-          "id": 1
-        },
-        {
-          "value": 0.0,
-          "id": 2
-        },
-        {
-          "value": 0.0,
-          "id": 3
-        },
-        {
-          "value": 2.0,
-          "id": 4
-        },
-        {
-          "value": 1.0,
-          "id": 5
-        },
-        {
-          "value": 0.0,
-          "id": 6
-        },
-        {
-          "value": 0.0,
-          "id": 7
-        },
-        {
-          "value": 0.0,
-          "id": 8
-        },
-        {
-          "value": 0.0,
-          "id": 9
-        },
-        {
-          "value": 1.0,
-          "id": 10
-        },
-        {
-          "value": 0.0,
-          "id": 11
-        },
-        {
-          "value": 1.0,
-          "id": 12
-        },
-        {
-          "value": 0.0,
-          "id": 13
-        }
-      ],
-      "leftModuleId": 8092529727411730,
-      "data": {
-        "outputRange": 0,
-        "triggerBlinkers": false,
-        "visualMode": 0,
-        "barMode": 0,
-        "theme": 0,
-        "textOpacity": 1.0,
-        "barsOpacity": 1.0,
-        "textMode": 0,
-        "bipolarColorMode": 0,
-        "lines": [
-          0.075000002980232239,
-          0.6600000262260437,
-          0.24500000476837158,
-          0.82999998331069946,
-          0.41499999165534973,
-          0.0,
-          0.58499997854232788,
-          0.17000000178813934,
-          0.75499999523162842,
-          0.34000000357627869,
-          0.92500001192092896,
-          0.50999999046325684,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ]
-      },
-      "pos": [
-        120,
+        73,
         -1
       ]
     }
   ],
   "cables": [
     {
-      "id": 7205140237636202,
-      "outputModuleId": 5386950514690086,
+      "id": 2149320885399501,
+      "outputModuleId": 8901890348922292,
       "outputId": 0,
-      "inputModuleId": 8092529727411730,
+      "inputModuleId": 4433332457627259,
       "inputId": 0,
       "color": "#63b546"
     },
     {
-      "id": 3712091664079536,
-      "outputModuleId": 5137660459732674,
+      "id": 1078651309363507,
+      "outputModuleId": 6820202276422574,
       "outputId": 0,
-      "inputModuleId": 2651748581265129,
+      "inputModuleId": 1752792538345290,
       "inputId": 1,
       "color": "#63b546"
     },
     {
-      "id": 1938013506420787,
-      "outputModuleId": 2651748581265129,
+      "id": 8612163248563045,
+      "outputModuleId": 1752792538345290,
       "outputId": 3,
-      "inputModuleId": 8092529727411730,
+      "inputModuleId": 4433332457627259,
       "inputId": 7,
       "color": "#63b546"
     },
     {
-      "id": 6033241215482586,
-      "outputModuleId": 8092529727411730,
+      "id": 5668689008829338,
+      "outputModuleId": 4433332457627259,
       "outputId": 0,
-      "inputModuleId": 4179751505682043,
+      "inputModuleId": 8807778771806782,
       "inputId": 0,
       "color": "#63b546"
     }

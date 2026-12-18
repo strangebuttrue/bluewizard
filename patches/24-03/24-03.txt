@@ -1,0 +1,14 @@
+CRICKETS
+========
+
+Three methods of bug sounds. 
+
+ONE (1): EUGENE triggers semi-regular bursts of chirps; they're made of bandpassed ~50/50 noise and square wave. 
+
+TWO (2): LLFO-triggered CHANCES triggers a BURST GENERATOR *and* an envelope modulating the B.G. clock. The chirps are BWF-filtered noise.
+
+THREE (3): Many channels, more complicated. 16 POLYGENE channels are set to lengths from 17-32 steps. The LLFO clocks 16 channels at 16 rates set by the first KNOLY POBS.
+
+POLYGENE gates the second LLFO, which puts out 16 channels of 22Hz gates. Another KNOLY POBS is provided to change this speed - this is equivalent to the BG clock. These in turh gate another noise/square mix via SLAP.
+
+Mix 'em , layer 'em, throw some reverb on it
