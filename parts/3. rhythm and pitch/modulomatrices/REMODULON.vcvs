@@ -1,128 +1,12 @@
 {
   "modules": [
     {
-      "id": 272493686881348,
-      "plugin": "Bogaudio",
-      "model": "Bogaudio-Mult",
-      "version": "2.6.47",
-      "params": [],
-      "leftModuleId": 8540431548586612,
-      "rightModuleId": 5553482887076110,
-      "data": {},
-      "pos": [
-        81,
-        -4
-      ]
-    },
-    {
-      "id": 5507501343603384,
-      "plugin": "Bogaudio",
-      "model": "Bogaudio-Mult",
-      "version": "2.6.47",
-      "params": [],
-      "leftModuleId": 6550223714096628,
-      "data": {},
-      "pos": [
-        96,
-        -4
-      ]
-    },
-    {
-      "id": 8290130271805453,
-      "plugin": "Fundamental",
-      "model": "CVMix",
-      "version": "2.6.4",
-      "params": [
-        {
-          "value": 0.0,
-          "id": 0
-        },
-        {
-          "value": 0.0,
-          "id": 1
-        },
-        {
-          "value": 0.0,
-          "id": 2
-        }
-      ],
-      "leftModuleId": 2500791289538286,
-      "rightModuleId": 6550223714096628,
-      "pos": [
-        90,
-        -4
-      ]
-    },
-    {
-      "id": 6550223714096628,
-      "plugin": "Fundamental",
-      "model": "CVMix",
-      "version": "2.6.4",
-      "params": [
-        {
-          "value": 0.0,
-          "id": 0
-        },
-        {
-          "value": 0.0,
-          "id": 1
-        },
-        {
-          "value": 0.0,
-          "id": 2
-        }
-      ],
-      "leftModuleId": 8290130271805453,
-      "rightModuleId": 5507501343603384,
-      "pos": [
-        93,
-        -4
-      ]
-    },
-    {
-      "id": 2500791289538286,
-      "plugin": "PdArray",
-      "model": "Ministep",
-      "version": "2.1.1",
-      "params": [],
-      "leftModuleId": 5553482887076110,
-      "rightModuleId": 8290130271805453,
-      "data": {
-        "nSteps": 10,
-        "offsetByHalfStep": false,
-        "stepScaleMode": 1,
-        "outputScaleMode": 0,
-        "currentStep": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      "pos": [
-        87,
-        -4
-      ]
-    },
-    {
-      "id": 8540431548586612,
+      "id": 5477456512255015,
       "plugin": "StochasticTelegraph",
       "model": "Fermata",
       "version": "2.0.32",
       "params": [],
-      "rightModuleId": 272493686881348,
+      "rightModuleId": 1852342315262281,
       "data": {
         "text": "REMODULON\n=========\n\nTwo MINISTEPS run off triggers passing through MULT. Set their period lengths independently in the \"MAX\" field if you want. Prime ratios of step length to \"MAX\" evoke intrigue and romance - and if \"MAX\" is prime, every step length is relatively prime. Higher modulo values are more conducive to chaotic perturbation.\n\nStep length is controlled by a CVMIX whose three attenuverters balance:\n\n1. Static voltage, unless you plug something in\n2. Feedback from this MINISTEP\n3. Cross-feedback from other MINISTEP.\n\nSequences grow less periodic with more feedback, and cross-feedback between the oscillators can bring you to some very strange places indeed.\n\nBut wait there's more. We'll also send you an LLFO to drive the thing with, plus a chest of useful tools - from a simple crossfade and lightweight comparator to a highly flexible clock divider and even FEIGEN which does the same thing as REMODULON sort of except different and cooler. Find them in the nearby selection <friends of remodulon.vcvs>.",
         "width": 3,
@@ -132,18 +16,18 @@
         "title_text": "REMODULON"
       },
       "pos": [
-        78,
-        -4
+        47,
+        -1
       ]
     },
     {
-      "id": 5553482887076110,
+      "id": 2242355775671311,
       "plugin": "PdArray",
       "model": "Ministep",
       "version": "2.1.1",
       "params": [],
-      "leftModuleId": 272493686881348,
-      "rightModuleId": 2500791289538286,
+      "leftModuleId": 1852342315262281,
+      "rightModuleId": 1696370252887993,
       "data": {
         "nSteps": 10,
         "offsetByHalfStep": false,
@@ -169,89 +53,205 @@
         ]
       },
       "pos": [
-        84,
-        -4
+        53,
+        -1
+      ]
+    },
+    {
+      "id": 1696370252887993,
+      "plugin": "PdArray",
+      "model": "Ministep",
+      "version": "2.1.1",
+      "params": [],
+      "leftModuleId": 2242355775671311,
+      "rightModuleId": 1866950778799999,
+      "data": {
+        "nSteps": 10,
+        "offsetByHalfStep": false,
+        "stepScaleMode": 1,
+        "outputScaleMode": 0,
+        "currentStep": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pos": [
+        56,
+        -1
+      ]
+    },
+    {
+      "id": 1866950778799999,
+      "plugin": "Fundamental",
+      "model": "CVMix",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        }
+      ],
+      "leftModuleId": 1696370252887993,
+      "rightModuleId": 3869945251136238,
+      "pos": [
+        59,
+        -1
+      ]
+    },
+    {
+      "id": 186090279896488,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Mult",
+      "version": "2.6.47",
+      "params": [],
+      "leftModuleId": 3869945251136238,
+      "data": {},
+      "pos": [
+        65,
+        -1
+      ]
+    },
+    {
+      "id": 1852342315262281,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Mult",
+      "version": "2.6.47",
+      "params": [],
+      "leftModuleId": 5477456512255015,
+      "rightModuleId": 2242355775671311,
+      "data": {},
+      "pos": [
+        50,
+        -1
+      ]
+    },
+    {
+      "id": 3869945251136238,
+      "plugin": "Fundamental",
+      "model": "CVMix",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        }
+      ],
+      "leftModuleId": 1866950778799999,
+      "rightModuleId": 186090279896488,
+      "pos": [
+        62,
+        -1
       ]
     }
   ],
   "cables": [
     {
-      "id": 7571727012765881,
-      "outputModuleId": 5553482887076110,
+      "id": 285081894966536,
+      "outputModuleId": 2242355775671311,
       "outputId": 0,
-      "inputModuleId": 5507501343603384,
+      "inputModuleId": 186090279896488,
       "inputId": 0,
       "color": "#dd6600"
     },
     {
-      "id": 8363653973336981,
-      "outputModuleId": 2500791289538286,
+      "id": 7500854485202716,
+      "outputModuleId": 1696370252887993,
       "outputId": 0,
-      "inputModuleId": 5507501343603384,
+      "inputModuleId": 186090279896488,
       "inputId": 1,
       "color": "#ff8b37"
     },
     {
-      "id": 292531994182921,
-      "outputModuleId": 5553482887076110,
+      "id": 528404651418471,
+      "outputModuleId": 2242355775671311,
       "outputId": 0,
-      "inputModuleId": 8290130271805453,
+      "inputModuleId": 1866950778799999,
       "inputId": 1,
       "color": "#ffbb22"
     },
     {
-      "id": 2886375310339695,
-      "outputModuleId": 2500791289538286,
+      "id": 5380543383856094,
+      "outputModuleId": 1696370252887993,
       "outputId": 0,
-      "inputModuleId": 8290130271805453,
+      "inputModuleId": 1866950778799999,
       "inputId": 2,
       "color": "#ffbb22"
     },
     {
-      "id": 5976752536988173,
-      "outputModuleId": 2500791289538286,
+      "id": 1306511317012062,
+      "outputModuleId": 1696370252887993,
       "outputId": 0,
-      "inputModuleId": 6550223714096628,
+      "inputModuleId": 3869945251136238,
       "inputId": 1,
       "color": "#ffbb22"
     },
     {
-      "id": 5580697572363958,
-      "outputModuleId": 5553482887076110,
+      "id": 1089926518559549,
+      "outputModuleId": 2242355775671311,
       "outputId": 0,
-      "inputModuleId": 6550223714096628,
+      "inputModuleId": 3869945251136238,
       "inputId": 2,
       "color": "#ffbb22"
     },
     {
-      "id": 2931147328725634,
-      "outputModuleId": 272493686881348,
+      "id": 7705760884182501,
+      "outputModuleId": 1852342315262281,
       "outputId": 0,
-      "inputModuleId": 5553482887076110,
+      "inputModuleId": 2242355775671311,
       "inputId": 1,
       "color": "#ff0000"
     },
     {
-      "id": 5816445063759904,
-      "outputModuleId": 8290130271805453,
+      "id": 7130915164761111,
+      "outputModuleId": 1866950778799999,
       "outputId": 0,
-      "inputModuleId": 5553482887076110,
+      "inputModuleId": 2242355775671311,
       "inputId": 3,
       "color": "#ffbb22"
     },
     {
-      "id": 8816765259559046,
-      "outputModuleId": 272493686881348,
+      "id": 1752635379262532,
+      "outputModuleId": 1852342315262281,
       "outputId": 1,
-      "inputModuleId": 2500791289538286,
+      "inputModuleId": 1696370252887993,
       "inputId": 1,
       "color": "#ff0000"
     },
     {
-      "id": 664887791898777,
-      "outputModuleId": 6550223714096628,
+      "id": 2322171123215413,
+      "outputModuleId": 3869945251136238,
       "outputId": 0,
-      "inputModuleId": 2500791289538286,
+      "inputModuleId": 1696370252887993,
       "inputId": 3,
       "color": "#ffbb22"
     }
