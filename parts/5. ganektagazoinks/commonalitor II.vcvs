@@ -1,7 +1,37 @@
 {
   "modules": [
     {
-      "id": 4699346271570233,
+      "id": 1959651725170725,
+      "plugin": "TinyTricks",
+      "model": "TT-A",
+      "version": "2.5.4",
+      "params": [],
+      "leftModuleId": 6822261292316703,
+      "rightModuleId": 2251707366146867,
+      "data": {
+        "skin": 4,
+        "forcebright": false,
+        "followrackskin": true
+      },
+      "pos": [
+        73,
+        -1
+      ]
+    },
+    {
+      "id": 2251707366146867,
+      "plugin": "GrandeModular",
+      "model": "Split8",
+      "version": "2.8.0",
+      "params": [],
+      "leftModuleId": 1959651725170725,
+      "pos": [
+        78,
+        -1
+      ]
+    },
+    {
+      "id": 7584957473942796,
       "plugin": "Fundamental",
       "model": "Sum",
       "version": "2.6.4",
@@ -11,148 +41,31 @@
           "id": 0
         }
       ],
-      "leftModuleId": 854819817813969,
-      "rightModuleId": 4023510021655182,
+      "leftModuleId": 1809168408690416,
+      "rightModuleId": 3107839105009087,
       "pos": [
-        217,
+        62,
         -1
       ]
     },
     {
-      "id": 8940317356749935,
-      "plugin": "GrandeModular",
-      "model": "Split8",
-      "version": "2.8.0",
-      "params": [],
-      "leftModuleId": 1472341405616898,
-      "rightModuleId": 2845961255414176,
-      "pos": [
-        233,
-        -1
-      ]
-    },
-    {
-      "id": 5146952503921084,
+      "id": 5755768024377593,
       "plugin": "GrandeModular",
       "model": "Merge8",
       "version": "2.8.0",
       "params": [],
-      "rightModuleId": 6700933532661236,
+      "leftModuleId": 943394938176943,
+      "rightModuleId": 1471586325074303,
       "data": {
         "channels_merge": -1
       },
       "pos": [
-        211,
+        56,
         -1
       ]
     },
     {
-      "id": 854819817813969,
-      "plugin": "dbRackModules",
-      "model": "PLC",
-      "version": "2.7.0",
-      "params": [
-        {
-          "value": 0.0,
-          "id": 0
-        },
-        {
-          "value": 0.0,
-          "id": 1
-        },
-        {
-          "value": 0.0,
-          "id": 2
-        },
-        {
-          "value": 0.0,
-          "id": 3
-        },
-        {
-          "value": 0.17500001192092896,
-          "id": 4
-        },
-        {
-          "value": 0.0,
-          "id": 5
-        },
-        {
-          "value": 0.0,
-          "id": 6
-        },
-        {
-          "value": 0.0,
-          "id": 7
-        },
-        {
-          "value": 0.0,
-          "id": 8
-        },
-        {
-          "value": 0.0,
-          "id": 9
-        },
-        {
-          "value": 0.10000000149011612,
-          "id": 10
-        },
-        {
-          "value": 0.0,
-          "id": 11
-        },
-        {
-          "value": 0.0,
-          "id": 12
-        },
-        {
-          "value": 0.0,
-          "id": 13
-        },
-        {
-          "value": 0.0,
-          "id": 14
-        },
-        {
-          "value": 0.0,
-          "id": 15
-        }
-      ],
-      "leftModuleId": 6700933532661236,
-      "rightModuleId": 4699346271570233,
-      "data": {
-        "min": -10.0,
-        "max": 10.0,
-        "maxChannels": 16
-      },
-      "pos": [
-        215,
-        -1
-      ]
-    },
-    {
-      "id": 4023510021655182,
-      "plugin": "SubmarineFree",
-      "model": "A0-101",
-      "version": "2.0.4",
-      "params": [
-        {
-          "value": 22.0,
-          "id": 0
-        },
-        {
-          "value": 1000.0,
-          "id": 1
-        }
-      ],
-      "leftModuleId": 4699346271570233,
-      "rightModuleId": 3924078552068525,
-      "pos": [
-        220,
-        -1
-      ]
-    },
-    {
-      "id": 6700933532661236,
+      "id": 1471586325074303,
       "plugin": "GrandeModular",
       "model": "Push",
       "version": "2.8.0",
@@ -174,7 +87,7 @@
           "id": 3
         },
         {
-          "value": 0.0,
+          "value": 2.0,
           "id": 4
         },
         {
@@ -186,7 +99,7 @@
           "id": 6
         },
         {
-          "value": 0.0,
+          "value": 2.0,
           "id": 7
         },
         {
@@ -198,11 +111,11 @@
           "id": 9
         },
         {
-          "value": 0.0,
+          "value": 2.0,
           "id": 10
         },
         {
-          "value": 0.0,
+          "value": 2.0,
           "id": 11
         },
         {
@@ -282,8 +195,8 @@
           "id": 30
         }
       ],
-      "leftModuleId": 5146952503921084,
-      "rightModuleId": 854819817813969,
+      "leftModuleId": 5755768024377593,
+      "rightModuleId": 1809168408690416,
       "data": {
         "modestates": [
           false,
@@ -305,46 +218,131 @@
         "one_hot": false
       },
       "pos": [
-        213,
+        58,
         -1
       ]
     },
     {
-      "id": 2845961255414176,
-      "plugin": "StochasticTelegraph",
-      "model": "Fermata",
-      "version": "2.0.30",
-      "params": [],
-      "leftModuleId": 8940317356749935,
+      "id": 1809168408690416,
+      "plugin": "dbRackModules",
+      "model": "PLC",
+      "version": "2.7.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.17500001192092896,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 0.10000000149011612,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        }
+      ],
+      "leftModuleId": 1471586325074303,
+      "rightModuleId": 7584957473942796,
       "data": {
-        "text": "COMMONALITOR II\n===============\n\nSend a polyphonic signal (0-10v only pls) into the MULT - a few handy ways to do so are included - and COMMONALITOR II will multiply all the voltages by the reciprocal of their sum, so that the output voltages always add up to 10. Inputing oscillators is highly recommended, but static signals are fine too!  Feed the result to a docB PHO for some semi-freaky periodic oscillations. You can always leave the CHAN knob on POLYMULT on 16, it's fine.  ",
-        "width": 3,
-        "screen_colors": 281200098803712,
-        "font_choice": "fonts/RobotoMono-Medium.ttf",
-        "visible_lines": 28,
-        "title_text": "COMMONALITOR II"
+        "min": -10.0,
+        "max": 10.0,
+        "maxChannels": 16
       },
       "pos": [
-        235,
+        60,
         -1
       ]
     },
     {
-      "id": 3924078552068525,
+      "id": 3107839105009087,
+      "plugin": "SubmarineFree",
+      "model": "A0-101",
+      "version": "2.0.4",
+      "params": [
+        {
+          "value": 22.0,
+          "id": 0
+        },
+        {
+          "value": 1000.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 7584957473942796,
+      "rightModuleId": 2199622372656268,
+      "pos": [
+        65,
+        -1
+      ]
+    },
+    {
+      "id": 2199622372656268,
       "plugin": "Bogaudio",
       "model": "Bogaudio-Mult",
       "version": "2.6.47",
       "params": [],
-      "leftModuleId": 4023510021655182,
-      "rightModuleId": 3834821455482003,
+      "leftModuleId": 3107839105009087,
+      "rightModuleId": 6822261292316703,
       "data": {},
       "pos": [
-        222,
+        67,
         -1
       ]
     },
     {
-      "id": 3834821455482003,
+      "id": 6822261292316703,
       "plugin": "Bogaudio",
       "model": "Bogaudio-PolyMult",
       "version": "2.6.47",
@@ -354,87 +352,89 @@
           "id": 0
         }
       ],
-      "leftModuleId": 3924078552068525,
-      "rightModuleId": 1472341405616898,
+      "leftModuleId": 2199622372656268,
+      "rightModuleId": 1959651725170725,
       "data": {},
       "pos": [
-        225,
+        70,
         -1
       ]
     },
     {
-      "id": 1472341405616898,
-      "plugin": "TinyTricks",
-      "model": "TT-A",
-      "version": "2.5.4",
+      "id": 943394938176943,
+      "plugin": "StochasticTelegraph",
+      "model": "Fermata",
+      "version": "2.0.32",
       "params": [],
-      "leftModuleId": 3834821455482003,
-      "rightModuleId": 8940317356749935,
+      "rightModuleId": 5755768024377593,
       "data": {
-        "skin": 4,
-        "forcebright": false,
-        "followrackskin": true
+        "text": "COMMONALITOR II\n===============\n\nSend a polyphonic signal (0-10v only pls) into the MULT - a few handy ways to do so are included - and COMMONALITOR II will multiply all the voltages by the reciprocal of their sum, so that the output voltages always add up to 10. Inputing oscillators is highly recommended, but static signals are fine too!  Feed the result to a docB PHO for some semi-freaky periodic oscillations. You can always leave the CHAN knob on POLYMULT on 16, it's fine.  ",
+        "width": 3,
+        "screen_colors": 281200098803712,
+        "font_choice": "fonts/RobotoMono-Medium.ttf",
+        "visible_lines": 28,
+        "title_text": "COMMONALITOR II"
       },
       "pos": [
-        228,
+        53,
         -1
       ]
     }
   ],
   "cables": [
     {
-      "id": 734258280973689,
-      "outputModuleId": 4023510021655182,
+      "id": 680910892114310,
+      "outputModuleId": 3107839105009087,
       "outputId": 0,
-      "inputModuleId": 3834821455482003,
+      "inputModuleId": 6822261292316703,
       "inputId": 1,
       "color": "#ffbb22"
     },
     {
-      "id": 3906115507805829,
-      "outputModuleId": 1472341405616898,
+      "id": 1991832262603677,
+      "outputModuleId": 1959651725170725,
       "outputId": 6,
-      "inputModuleId": 8940317356749935,
+      "inputModuleId": 2251707366146867,
       "inputId": 0,
       "color": "#dd6600"
     },
     {
-      "id": 5038721588770054,
-      "outputModuleId": 5146952503921084,
+      "id": 820621263540826,
+      "outputModuleId": 5755768024377593,
       "outputId": 0,
-      "inputModuleId": 3924078552068525,
+      "inputModuleId": 2199622372656268,
       "inputId": 0,
       "color": "#dd6600"
     },
     {
-      "id": 1810905350132012,
-      "outputModuleId": 3834821455482003,
+      "id": 4299896716147473,
+      "outputModuleId": 6822261292316703,
       "outputId": 0,
-      "inputModuleId": 1472341405616898,
+      "inputModuleId": 1959651725170725,
       "inputId": 1,
       "color": "#ffbb22"
     },
     {
-      "id": 2871001812026064,
-      "outputModuleId": 3924078552068525,
+      "id": 1688914352701817,
+      "outputModuleId": 2199622372656268,
       "outputId": 0,
-      "inputModuleId": 1472341405616898,
+      "inputModuleId": 1959651725170725,
       "inputId": 0,
       "color": "#dd6600"
     },
     {
-      "id": 8045722982113786,
-      "outputModuleId": 3924078552068525,
+      "id": 8390113800464524,
+      "outputModuleId": 2199622372656268,
       "outputId": 4,
-      "inputModuleId": 4699346271570233,
+      "inputModuleId": 7584957473942796,
       "inputId": 0,
       "color": "#ffbb22"
     },
     {
-      "id": 8442021450795035,
-      "outputModuleId": 4699346271570233,
+      "id": 8630006339469897,
+      "outputModuleId": 7584957473942796,
       "outputId": 0,
-      "inputModuleId": 4023510021655182,
+      "inputModuleId": 3107839105009087,
       "inputId": 0,
       "color": "#ffbb22"
     }

@@ -1,10 +1,134 @@
 {
   "modules": [
     {
-      "id": 6478292864635792,
+      "id": 6103153938095429,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 1145081599166793,
+      "data": {
+        "text": "mix = 1 perturbed signal",
+        "fg": "#29b2ef",
+        "bg": "#000000"
+      },
+      "pos": [
+        51,
+        -3
+      ]
+    },
+    {
+      "id": 6254217733742710,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 1114010904277598,
+      "rightModuleId": 7699683203730417,
+      "data": {
+        "text": "IN 1.course 2.shake 2.perturbation",
+        "fg": "#29b2ef",
+        "bg": "#000000"
+      },
+      "pos": [
+        33,
+        -3
+      ]
+    },
+    {
+      "id": 1114010904277598,
+      "plugin": "SubmarineFree",
+      "model": "TD-202",
+      "version": "2.0.4",
+      "params": [],
+      "leftModuleId": 7361215676816614,
+      "rightModuleId": 6254217733742710,
+      "data": {
+        "text": "3.trigger",
+        "fg": "#29b2ef",
+        "bg": "#000000"
+      },
+      "pos": [
+        31,
+        -3
+      ]
+    },
+    {
+      "id": 1145081599166793,
+      "plugin": "Fundamental",
+      "model": "Fade",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.5,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 6613292254474751,
+      "rightModuleId": 6103153938095429,
+      "data": {
+        "panLaw": 0
+      },
+      "pos": [
+        48,
+        -3
+      ]
+    },
+    {
+      "id": 2086371137848248,
+      "plugin": "StochasticTelegraph",
+      "model": "Fermata",
+      "version": "2.0.32",
+      "params": [],
+      "rightModuleId": 7361215676816614,
+      "data": {
+        "text": "PERTURBATOR (per-TUR-buh-TOR)\n-----------------------------\n\nUpon trigger, an envelope crossfades voltage 1 into voltage 2 and back again. If voltage 1 is a low-frequency oscillation and voltage 2 a higher one, this will look a little like an oscillation  \"perturbed\" and regaining its course\n",
+        "width": 3,
+        "screen_colors": 1095216660480,
+        "font_choice": "fonts/RobotoMono-Bold.ttf",
+        "visible_lines": 28,
+        "title_text": "PERTURBATOR"
+      },
+      "pos": [
+        25,
+        -3
+      ]
+    },
+    {
+      "id": 6613292254474751,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Offset",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": -0.5,
+          "id": 0
+        },
+        {
+          "value": 0.22360679507255554,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 7699683203730417,
+      "rightModuleId": 1145081599166793,
+      "data": {
+        "disableOutputLimit": false,
+        "offset_first": false
+      },
+      "pos": [
+        45,
+        -3
+      ]
+    },
+    {
+      "id": 7699683203730417,
       "plugin": "Bogaudio",
       "model": "Bogaudio-DADSRH",
-      "version": "2.4.45",
+      "version": "2.6.47",
       "params": [
         {
           "value": 0.0,
@@ -63,196 +187,73 @@
           "id": 13
         }
       ],
-      "leftModuleId": 6139957584080597,
-      "rightModuleId": 2775031282079020,
+      "leftModuleId": 6254217733742710,
+      "rightModuleId": 6613292254474751,
       "data": {
         "triggerOnLoad": true,
         "shouldTriggerOnLoad": false
       },
       "pos": [
-        77,
-        -1
+        35,
+        -3
       ]
     },
     {
-      "id": 5914148088047954,
-      "plugin": "StochasticTelegraph",
-      "model": "Fermata",
-      "version": "2.0.17",
-      "params": [],
-      "rightModuleId": 8202994569753456,
-      "data": {
-        "text": "PERTURBATOR (per-TUR-buh-TOR)\n-----------------------------\n\nUpon trigger, an envelope crossfades voltage 1 into voltage 2 and back again. If voltage 1 is a low-frequency oscillation and voltage 2 a higher one, this will look a little like an oscillation  \"perturbed\" and regaining its course\n",
-        "width": 3,
-        "screen_colors": 1095216660480,
-        "font_choice": "fonts/RobotoMono-Bold.ttf",
-        "title_text": "PERTURBATOR"
-      },
-      "pos": [
-        67,
-        -1
-      ]
-    },
-    {
-      "id": 6802582649196301,
-      "plugin": "Fundamental",
-      "model": "Fade",
-      "version": "2.6.1",
-      "params": [
-        {
-          "value": 0.5,
-          "id": 0
-        },
-        {
-          "value": 1.0,
-          "id": 1
-        }
-      ],
-      "leftModuleId": 2775031282079020,
-      "rightModuleId": 1810954016402861,
-      "data": {
-        "panLaw": 0
-      },
-      "pos": [
-        90,
-        -1
-      ]
-    },
-    {
-      "id": 8202994569753456,
+      "id": 7361215676816614,
       "plugin": "Stoermelder-P1",
       "model": "StripBay4",
-      "version": "2.0.beta4",
+      "version": "2.7.0",
       "params": [],
-      "leftModuleId": 5914148088047954,
-      "rightModuleId": 7927028152725519,
+      "leftModuleId": 2086371137848248,
+      "rightModuleId": 1114010904277598,
       "data": {
         "panelTheme": 0,
         "conId": ""
       },
       "pos": [
-        70,
-        -1
-      ]
-    },
-    {
-      "id": 6139957584080597,
-      "plugin": "SubmarineFree",
-      "model": "TD-202",
-      "version": "2.0.4",
-      "params": [],
-      "leftModuleId": 7927028152725519,
-      "rightModuleId": 6478292864635792,
-      "data": {
-        "text": "IN 1.course 2.shake 2.perturbation",
-        "fg": "#29b2ef",
-        "bg": "#000000"
-      },
-      "pos": [
-        75,
-        -1
-      ]
-    },
-    {
-      "id": 7927028152725519,
-      "plugin": "SubmarineFree",
-      "model": "TD-202",
-      "version": "2.0.4",
-      "params": [],
-      "leftModuleId": 8202994569753456,
-      "rightModuleId": 6139957584080597,
-      "data": {
-        "text": "3.trigger",
-        "fg": "#29b2ef",
-        "bg": "#000000"
-      },
-      "pos": [
-        73,
-        -1
-      ]
-    },
-    {
-      "id": 1810954016402861,
-      "plugin": "SubmarineFree",
-      "model": "TD-202",
-      "version": "2.0.4",
-      "params": [],
-      "leftModuleId": 6802582649196301,
-      "data": {
-        "text": "mix = 1 perturbed signal",
-        "fg": "#29b2ef",
-        "bg": "#000000"
-      },
-      "pos": [
-        93,
-        -1
-      ]
-    },
-    {
-      "id": 2775031282079020,
-      "plugin": "Bogaudio",
-      "model": "Bogaudio-Offset",
-      "version": "2.4.45",
-      "params": [
-        {
-          "value": -0.5,
-          "id": 0
-        },
-        {
-          "value": 0.22360679507255554,
-          "id": 1
-        }
-      ],
-      "leftModuleId": 6478292864635792,
-      "rightModuleId": 6802582649196301,
-      "data": {
-        "disableOutputLimit": false,
-        "offset_first": false
-      },
-      "pos": [
-        87,
-        -1
+        28,
+        -3
       ]
     }
   ],
   "cables": [
     {
-      "id": 8092531085391609,
-      "outputModuleId": 6478292864635792,
+      "id": 3139075806286425,
+      "outputModuleId": 7699683203730417,
       "outputId": 0,
-      "inputModuleId": 2775031282079020,
+      "inputModuleId": 6613292254474751,
       "inputId": 2,
       "color": "#0986ad"
     },
     {
-      "id": 7084170699063406,
-      "outputModuleId": 8202994569753456,
+      "id": 6813509964534773,
+      "outputModuleId": 7361215676816614,
       "outputId": 2,
-      "inputModuleId": 6478292864635792,
+      "inputModuleId": 7699683203730417,
       "inputId": 0,
       "color": "#0c8e15"
     },
     {
-      "id": 7441572696688346,
-      "outputModuleId": 2775031282079020,
+      "id": 8904863480791049,
+      "outputModuleId": 6613292254474751,
       "outputId": 0,
-      "inputModuleId": 6802582649196301,
+      "inputModuleId": 1145081599166793,
       "inputId": 0,
       "color": "#c91847"
     },
     {
-      "id": 7252294353156173,
-      "outputModuleId": 8202994569753456,
+      "id": 4863661199565941,
+      "outputModuleId": 7361215676816614,
       "outputId": 1,
-      "inputModuleId": 6802582649196301,
+      "inputModuleId": 1145081599166793,
       "inputId": 2,
       "color": "#c9b70e"
     },
     {
-      "id": 8995853409628576,
-      "outputModuleId": 8202994569753456,
+      "id": 3136912296278247,
+      "outputModuleId": 7361215676816614,
       "outputId": 0,
-      "inputModuleId": 6802582649196301,
+      "inputModuleId": 1145081599166793,
       "inputId": 1,
       "color": "#c91847"
     }
