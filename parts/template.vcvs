@@ -1,0 +1,559 @@
+{
+  "modules": [
+    {
+      "id": 102336832102781,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 6834760430801540,
+      "rightModuleId": 7219718897214804,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0040000001899898052,
+          0.0039999987930059433,
+          0.55400049686431885
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        189,
+        0
+      ]
+    },
+    {
+      "id": 769176427859723,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 691870022783072,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.32500004768371582,
+          0.55700063705444336,
+          0.020000034943223
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        193,
+        -1
+      ]
+    },
+    {
+      "id": 303297726841371,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 2515602203959803,
+      "rightModuleId": 7386920940815779,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0,
+          0.11699987947940826,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        184,
+        0
+      ]
+    },
+    {
+      "id": 419857675369596,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7386920940815779,
+      "rightModuleId": 1142497545728043,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0,
+          0.20400004088878632,
+          1.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        186,
+        0
+      ]
+    },
+    {
+      "id": 7219718897214804,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 102336832102781,
+      "rightModuleId": 8605609499413602,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.3289998471736908,
+          0.13500002026557922,
+          1.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        190,
+        0
+      ]
+    },
+    {
+      "id": 1994415860346219,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7159401082835926,
+      "rightModuleId": 1387445717868518,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.56100034713745117,
+          0.09400031715631485,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        190,
+        -1
+      ]
+    },
+    {
+      "id": 7613235597617744,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 1147095871296316,
+      "rightModuleId": 8267078032726203,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.67699998617172241,
+          0.29700088500976563,
+          0.29600065946578979
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        184,
+        -1
+      ]
+    },
+    {
+      "id": 7386920940815779,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 303297726841371,
+      "rightModuleId": 419857675369596,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0,
+          0.11699987947940826,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        185,
+        0
+      ]
+    },
+    {
+      "id": 1142497545728043,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 419857675369596,
+      "rightModuleId": 6834760430801540,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0,
+          0.20400004088878632,
+          1.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        187,
+        0
+      ]
+    },
+    {
+      "id": 691870022783072,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 1387445717868518,
+      "rightModuleId": 769176427859723,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.32500004768371582,
+          0.55700063705444336,
+          0.020000034943223
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        192,
+        -1
+      ]
+    },
+    {
+      "id": 8605609499413602,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7219718897214804,
+      "rightModuleId": 7448102144591226,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.3289998471736908,
+          0.13500002026557922,
+          1.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        191,
+        0
+      ]
+    },
+    {
+      "id": 8267078032726203,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7613235597617744,
+      "rightModuleId": 3639069102558156,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.67699998617172241,
+          0.29700088500976563,
+          0.29600065946578979
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        185,
+        -1
+      ]
+    },
+    {
+      "id": 7251440379347615,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7448102144591226,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.083000056445598602,
+          0.0040000001899898052,
+          0.31600084900856018
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        193,
+        0
+      ]
+    },
+    {
+      "id": 1387445717868518,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 1994415860346219,
+      "rightModuleId": 691870022783072,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.56100034713745117,
+          0.09400031715631485,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        191,
+        -1
+      ]
+    },
+    {
+      "id": 7448102144591226,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 8605609499413602,
+      "rightModuleId": 7251440379347615,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.083000056445598602,
+          0.0040000001899898052,
+          0.31600084900856018
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        192,
+        0
+      ]
+    },
+    {
+      "id": 6834760430801540,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 1142497545728043,
+      "rightModuleId": 102336832102781,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.0040000001899898052,
+          0.0039999987930059433,
+          0.55400049686431885
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        188,
+        0
+      ]
+    },
+    {
+      "id": 3639069102558156,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 8267078032726203,
+      "rightModuleId": 7820435999331968,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.60800027847290039,
+          0.0,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        186,
+        -1
+      ]
+    },
+    {
+      "id": 7820435999331968,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 3639069102558156,
+      "rightModuleId": 341793830774767,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.60800027847290039,
+          0.0,
+          0.0
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        187,
+        -1
+      ]
+    },
+    {
+      "id": 7159401082835926,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 341793830774767,
+      "rightModuleId": 1994415860346219,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.78099977970123291,
+          0.34800028800964355,
+          0.0130000039935112
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        189,
+        -1
+      ]
+    },
+    {
+      "id": 7371797939962287,
+      "plugin": "StochasticTelegraph",
+      "model": "Fermata",
+      "version": "2.0.32",
+      "params": [],
+      "rightModuleId": 8416409970601774,
+      "data": {
+        "text": "SOME PITCHES\n\nC - 0.980 - 0.000 - 0.020\nG - 0.565 - 0.585 - 0.605\nD - 0.150 - 0.170 - 0.190\nA - 0.735 - 0.755 - 0.775\nE - 0.320 - 0.340 - 0.360\nB - 0.905 - 0.925 - 0.945\nF#- 0.490 - 0.510 - 0.530\nC#- 0.075 - 0.095 - 0.115\nAb- 0.660 - 0.680 - 0.700\nEb- 0.245 - 0.265 - 0.285\nBb- 0.830 - 0.850 - 0.870\nF - 0.415 - 0.435 - 0.455\n\n\nto multiply frequency, add voltage\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nx 2 = + 1v\nx 3 = + 1.585v\nx 5 = + 2.322v\nx 7 = + 2.808v\nx 11 = + 3.460v\nx 13 = + 3.701v\nx 17 = + 4.088v\nx 19 = + 4.249v\nx 23 = 4.524v\nx 29 = 4.858v\nx 31 = 4.955v\nx 37 = 5.211v\n\nsubtract to divide (duh)\noctave identity +/-1v ",
+        "width": 4,
+        "screen_colors": 281200098803712,
+        "font_choice": "res/fonts/ShareTechMono-Regular.ttf",
+        "visible_lines": 28,
+        "title_text": "VOLTBUCH"
+      },
+      "pos": [
+        176,
+        0
+      ]
+    },
+    {
+      "id": 341793830774767,
+      "plugin": "CountModula",
+      "model": "LightStrip",
+      "version": "2.6.0",
+      "params": [],
+      "leftModuleId": 7820435999331968,
+      "rightModuleId": 7159401082835926,
+      "data": {
+        "moduleVersion": 1,
+        "color": [
+          0.78099977970123291,
+          0.34800028800964355,
+          0.0130000039935112
+        ],
+        "narrowMode": false,
+        "theme": 5
+      },
+      "pos": [
+        188,
+        -1
+      ]
+    },
+    {
+      "id": 2515602203959803,
+      "plugin": "Stoermelder-P1",
+      "model": "Mb",
+      "version": "2.7.0",
+      "params": [],
+      "leftModuleId": 8416409970601774,
+      "rightModuleId": 303297726841371,
+      "data": {
+        "mode": 2
+      },
+      "pos": [
+        182,
+        0
+      ]
+    },
+    {
+      "id": 983837232386181,
+      "plugin": "Core",
+      "model": "AudioInterface2",
+      "version": "2.6.6",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        }
+      ],
+      "rightModuleId": 1147095871296316,
+      "data": {
+        "audio": {
+          "driver": 6,
+          "sampleRate": 0.0,
+          "blockSize": 0,
+          "inputOffset": -1015825725,
+          "outputOffset": -1015647059
+        },
+        "dcFilter": true
+      },
+      "pos": [
+        176,
+        -1
+      ]
+    },
+    {
+      "id": 1147095871296316,
+      "plugin": "Inklen-CableColourKey",
+      "model": "CableColourKey",
+      "version": "2.0.3",
+      "params": [],
+      "leftModuleId": 983837232386181,
+      "rightModuleId": 7613235597617744,
+      "data": {
+        "theme": 3
+      },
+      "pos": [
+        181,
+        -1
+      ]
+    },
+    {
+      "id": 8416409970601774,
+      "plugin": "Stoermelder-P1",
+      "model": "StripPp",
+      "version": "2.7.0",
+      "params": [],
+      "leftModuleId": 7371797939962287,
+      "rightModuleId": 2515602203959803,
+      "data": {
+        "panelTheme": 0,
+        "showPreview": true
+      },
+      "pos": [
+        180,
+        0
+      ]
+    }
+  ],
+  "cables": []
+}
